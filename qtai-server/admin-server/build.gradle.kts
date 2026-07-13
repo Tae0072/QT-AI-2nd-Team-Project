@@ -29,7 +29,7 @@ dependencies {
     implementation("org.springframework.boot:spring-boot-starter-cache")
 
     implementation("com.github.ben-manes.caffeine:caffeine")
-    implementation("org.apache.pdfbox:pdfbox:3.0.3")
+    implementation("org.apache.pdfbox:pdfbox:3.0.8")
 
     // Flyway — DB 마이그레이션(운영 MySQL). 로컬/테스트 H2에서는 비활성(application.yml).
     implementation("org.flywaydb:flyway-core")
